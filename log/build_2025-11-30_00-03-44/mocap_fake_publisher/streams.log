@@ -1,0 +1,22 @@
+[0.842s] Invoking command in '/home/myat/multi_drone_ws/build/mocap_fake_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/mocap_fake_publisher -- -j12 -l12
+[0.933s] [100%] Built target mocap_publisher
+[0.956s] Invoked command in '/home/myat/multi_drone_ws/build/mocap_fake_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/mocap_fake_publisher -- -j12 -l12
+[0.973s] Invoking command in '/home/myat/multi_drone_ws/build/mocap_fake_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/mocap_fake_publisher
+[0.986s] -- Install configuration: ""
+[0.986s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/lib/mocap_fake_publisher/mocap_publisher
+[0.986s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/package_run_dependencies/mocap_fake_publisher
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/parent_prefix_path/mocap_fake_publisher
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/ament_prefix_path.sh
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/ament_prefix_path.dsv
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/path.sh
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/path.dsv
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.bash
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.sh
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.zsh
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.dsv
+[0.987s] -- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.dsv
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/packages/mocap_fake_publisher
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/cmake/mocap_fake_publisherConfig.cmake
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/cmake/mocap_fake_publisherConfig-version.cmake
+[0.987s] -- Up-to-date: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.xml
+[0.991s] Invoked command in '/home/myat/multi_drone_ws/build/mocap_fake_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/mocap_fake_publisher

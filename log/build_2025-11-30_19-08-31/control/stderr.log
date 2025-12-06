@@ -1,0 +1,4 @@
+[01m[K/home/myat/multi_drone_ws/src/control/src/wave.cpp:[m[K In member function ‘[01m[Kvoid MultiDroneController::generate_spiral_or_wave(DroneHandle&, const Vector3f&)[m[K’:
+[01m[K/home/myat/multi_drone_ws/src/control/src/wave.cpp:114:73:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstart[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  114 |     void generate_spiral_or_wave(DroneHandle &d, [01;35m[Kconst Eigen::Vector3f &start[m[K)
+      |                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K

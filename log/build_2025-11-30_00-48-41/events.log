@@ -1,0 +1,146 @@
+[0.000000] (-) TimerEvent: {}
+[0.000369] (-) JobUnselected: {'identifier': 'bringup_drone'}
+[0.000410] (-) JobUnselected: {'identifier': 'mocap2px4'}
+[0.000424] (-) JobUnselected: {'identifier': 'mocap_fake_publisher'}
+[0.000435] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000447] (control) JobQueued: {'identifier': 'control', 'dependencies': OrderedDict([('px4_msgs', '/home/myat/multi_drone_ws/install/px4_msgs')])}
+[0.000463] (control) JobStarted: {'identifier': 'control'}
+[0.010980] (control) JobProgress: {'identifier': 'control', 'progress': 'cmake'}
+[0.011454] (control) JobProgress: {'identifier': 'control', 'progress': 'build'}
+[0.011990] (control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/myat/multi_drone_ws/build/control', '--', '-j12', '-l12'], 'cwd': '/home/myat/multi_drone_ws/build/control', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', ':/home/myat/my_ws/install/gz_ros2_control/lib'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HISTFILESIZE', '2147450879'), ('LANGUAGE', 'en_US:en'), ('USER', 'myat'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/myat/multi_drone_ws/install/px4_msgs/lib:/home/myat/my_ws/install/gz_ros2_control/lib:/home/myat/my_uav/install/px4_msgs/lib:/usr/local/cuda-12.4/lib64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('LESS', '-R'), ('HOME', '/home/myat'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/myat'), ('DESKTOP_SESSION', 'ubuntu'), ('LSCOLORS', 'Gxfxcxdxdxegedabagacad'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'less'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2700'), ('SYSTEMD_EXEC_PID', '3303'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6973'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/myat/multi_drone_ws/install:/home/myat/my_ws/install:/home/myat/my_uav/install:/home/myat/hex_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'myat'), ('OSH', '/home/myat/.oh-my-bash'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:22041'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'myat'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/myat/.local/bin:/usr/local/cuda-12.4/bin:/home/myat/anaconda3/condabin:/opt/ros/humble/bin:/home/myat/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/myat:@/tmp/.ICE-unix/3257,unix/myat:/tmp/.ICE-unix/3257'), ('INVOCATION_ID', '61cd878af2a74468b195193f365eea50'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('HISTSIZE', '2147450879'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/px4_offboard:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/myat/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:563667f4-5009-4b8a-973b-060d7e111327'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/myat/multi_drone_ws/build/control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/myat/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/myat/multi_drone_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages:/home/myat/multi_drone_ws/install/bringup_drone/lib/python3.10/site-packages:/home/myat/my_ws/install/ros2sysmon/local/lib/python3.10/dist-packages:/home/myat/hex_ws/install/hexapod_description/lib/python3.10/site-packages:/home/myat/hex_ws/install/hexapod_control/lib/python3.10/site-packages:/home/myat/my_uav/install/vision_python/lib/python3.10/site-packages:/home/myat/my_uav/install/px4_offboard/lib/python3.10/site-packages:/home/myat/my_uav/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble')]), 'shell': False}
+[0.059680] (control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target auto_fly_test\x1b[0m\n'}
+[0.072528] (control) StdoutLine: {'line': b'[ 50%] Built target trajectory_fly\n'}
+[0.072742] (control) StdoutLine: {'line': b'[ 50%] Built target tf_node\n'}
+[0.073455] (control) StdoutLine: {'line': b'[ 75%] Built target px4_visualizer\n'}
+[0.079680] (control) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding CXX object CMakeFiles/auto_fly_test.dir/src/auto_fly_test.cpp.o\x1b[0m\n'}
+[0.099669] (-) TimerEvent: {}
+[0.199983] (-) TimerEvent: {}
+[0.300313] (-) TimerEvent: {}
+[0.400650] (-) TimerEvent: {}
+[0.501105] (-) TimerEvent: {}
+[0.601468] (-) TimerEvent: {}
+[0.701768] (-) TimerEvent: {}
+[0.802080] (-) TimerEvent: {}
+[0.902420] (-) TimerEvent: {}
+[1.002718] (-) TimerEvent: {}
+[1.103015] (-) TimerEvent: {}
+[1.203347] (-) TimerEvent: {}
+[1.303640] (-) TimerEvent: {}
+[1.404009] (-) TimerEvent: {}
+[1.504286] (-) TimerEvent: {}
+[1.604678] (-) TimerEvent: {}
+[1.705038] (-) TimerEvent: {}
+[1.805320] (-) TimerEvent: {}
+[1.905699] (-) TimerEvent: {}
+[2.006054] (-) TimerEvent: {}
+[2.106364] (-) TimerEvent: {}
+[2.206678] (-) TimerEvent: {}
+[2.307018] (-) TimerEvent: {}
+[2.407370] (-) TimerEvent: {}
+[2.507722] (-) TimerEvent: {}
+[2.608036] (-) TimerEvent: {}
+[2.708336] (-) TimerEvent: {}
+[2.808622] (-) TimerEvent: {}
+[2.908885] (-) TimerEvent: {}
+[3.009229] (-) TimerEvent: {}
+[3.109545] (-) TimerEvent: {}
+[3.209889] (-) TimerEvent: {}
+[3.310230] (-) TimerEvent: {}
+[3.410572] (-) TimerEvent: {}
+[3.510935] (-) TimerEvent: {}
+[3.611312] (-) TimerEvent: {}
+[3.711629] (-) TimerEvent: {}
+[3.811982] (-) TimerEvent: {}
+[3.912325] (-) TimerEvent: {}
+[4.012676] (-) TimerEvent: {}
+[4.113030] (-) TimerEvent: {}
+[4.213349] (-) TimerEvent: {}
+[4.313649] (-) TimerEvent: {}
+[4.414000] (-) TimerEvent: {}
+[4.514322] (-) TimerEvent: {}
+[4.614642] (-) TimerEvent: {}
+[4.714991] (-) TimerEvent: {}
+[4.815301] (-) TimerEvent: {}
+[4.915583] (-) TimerEvent: {}
+[5.015927] (-) TimerEvent: {}
+[5.116237] (-) TimerEvent: {}
+[5.216544] (-) TimerEvent: {}
+[5.316861] (-) TimerEvent: {}
+[5.417141] (-) TimerEvent: {}
+[5.517442] (-) TimerEvent: {}
+[5.617800] (-) TimerEvent: {}
+[5.718058] (-) TimerEvent: {}
+[5.818356] (-) TimerEvent: {}
+[5.918652] (-) TimerEvent: {}
+[6.018969] (-) TimerEvent: {}
+[6.119271] (-) TimerEvent: {}
+[6.219564] (-) TimerEvent: {}
+[6.320082] (-) TimerEvent: {}
+[6.420388] (-) TimerEvent: {}
+[6.520725] (-) TimerEvent: {}
+[6.621053] (-) TimerEvent: {}
+[6.721381] (-) TimerEvent: {}
+[6.821719] (-) TimerEvent: {}
+[6.922040] (-) TimerEvent: {}
+[7.022463] (-) TimerEvent: {}
+[7.122787] (-) TimerEvent: {}
+[7.223113] (-) TimerEvent: {}
+[7.323436] (-) TimerEvent: {}
+[7.423733] (-) TimerEvent: {}
+[7.524050] (-) TimerEvent: {}
+[7.624388] (-) TimerEvent: {}
+[7.724747] (-) TimerEvent: {}
+[7.825099] (-) TimerEvent: {}
+[7.925422] (-) TimerEvent: {}
+[8.025726] (-) TimerEvent: {}
+[8.126031] (-) TimerEvent: {}
+[8.226332] (-) TimerEvent: {}
+[8.326625] (-) TimerEvent: {}
+[8.426971] (-) TimerEvent: {}
+[8.527233] (-) TimerEvent: {}
+[8.627538] (-) TimerEvent: {}
+[8.727840] (-) TimerEvent: {}
+[8.828153] (-) TimerEvent: {}
+[8.928535] (-) TimerEvent: {}
+[9.028752] (-) TimerEvent: {}
+[9.129053] (-) TimerEvent: {}
+[9.229408] (-) TimerEvent: {}
+[9.329713] (-) TimerEvent: {}
+[9.430118] (-) TimerEvent: {}
+[9.530427] (-) TimerEvent: {}
+[9.630773] (-) TimerEvent: {}
+[9.637058] (control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable auto_fly_test\x1b[0m\n'}
+[9.730878] (-) TimerEvent: {}
+[9.831189] (-) TimerEvent: {}
+[9.931498] (-) TimerEvent: {}
+[10.031880] (-) TimerEvent: {}
+[10.132273] (-) TimerEvent: {}
+[10.232610] (-) TimerEvent: {}
+[10.235929] (control) StdoutLine: {'line': b'[100%] Built target auto_fly_test\n'}
+[10.248623] (control) CommandEnded: {'returncode': 0}
+[10.249310] (control) JobProgress: {'identifier': 'control', 'progress': 'install'}
+[10.259918] (control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/myat/multi_drone_ws/build/control'], 'cwd': '/home/myat/multi_drone_ws/build/control', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', ':/home/myat/my_ws/install/gz_ros2_control/lib'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HISTFILESIZE', '2147450879'), ('LANGUAGE', 'en_US:en'), ('USER', 'myat'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/myat/multi_drone_ws/install/px4_msgs/lib:/home/myat/my_ws/install/gz_ros2_control/lib:/home/myat/my_uav/install/px4_msgs/lib:/usr/local/cuda-12.4/lib64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('LESS', '-R'), ('HOME', '/home/myat'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/myat'), ('DESKTOP_SESSION', 'ubuntu'), ('LSCOLORS', 'Gxfxcxdxdxegedabagacad'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'less'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '2700'), ('SYSTEMD_EXEC_PID', '3303'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6973'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/myat/multi_drone_ws/install:/home/myat/my_ws/install:/home/myat/my_uav/install:/home/myat/hex_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'myat'), ('OSH', '/home/myat/.oh-my-bash'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:22041'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'myat'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/myat/.local/bin:/usr/local/cuda-12.4/bin:/home/myat/anaconda3/condabin:/opt/ros/humble/bin:/home/myat/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/myat:@/tmp/.ICE-unix/3257,unix/myat:/tmp/.ICE-unix/3257'), ('INVOCATION_ID', '61cd878af2a74468b195193f365eea50'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('HISTSIZE', '2147450879'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/px4_offboard:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/myat/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:563667f4-5009-4b8a-973b-060d7e111327'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('GZ_VERSION', 'harmonic'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/myat/multi_drone_ws/build/control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/myat/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/myat/multi_drone_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages:/home/myat/multi_drone_ws/install/bringup_drone/lib/python3.10/site-packages:/home/myat/my_ws/install/ros2sysmon/local/lib/python3.10/dist-packages:/home/myat/hex_ws/install/hexapod_description/lib/python3.10/site-packages:/home/myat/hex_ws/install/hexapod_control/lib/python3.10/site-packages:/home/myat/my_uav/install/vision_python/lib/python3.10/site-packages:/home/myat/my_uav/install/px4_offboard/lib/python3.10/site-packages:/home/myat/my_uav/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble')]), 'shell': False}
+[10.269315] (control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.269534] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/tf_node\n'}
+[10.269710] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/trajectory_fly\n'}
+[10.269974] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/px4_visualizer\n'}
+[10.270230] (control) StdoutLine: {'line': b'-- Installing: /home/myat/multi_drone_ws/install/control/lib/control/auto_fly_test\n'}
+[10.278378] (control) StdoutLine: {'line': b'-- Set runtime path of "/home/myat/multi_drone_ws/install/control/lib/control/auto_fly_test" to ""\n'}
+[10.278616] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/package_run_dependencies/control\n'}
+[10.278730] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/parent_prefix_path/control\n'}
+[10.278811] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/ament_prefix_path.sh\n'}
+[10.278872] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/ament_prefix_path.dsv\n'}
+[10.278941] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/path.sh\n'}
+[10.279021] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/path.dsv\n'}
+[10.279093] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.bash\n'}
+[10.279148] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.sh\n'}
+[10.279205] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.zsh\n'}
+[10.279260] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.dsv\n'}
+[10.279313] (control) StdoutLine: {'line': b'-- Installing: /home/myat/multi_drone_ws/install/control/share/control/package.dsv\n'}
+[10.279364] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/packages/control\n'}
+[10.279404] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/cmake/controlConfig.cmake\n'}
+[10.279444] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/cmake/controlConfig-version.cmake\n'}
+[10.279482] (control) StdoutLine: {'line': b'-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/package.xml\n'}
+[10.280839] (control) CommandEnded: {'returncode': 0}
+[10.294404] (control) JobEnded: {'identifier': 'control', 'rc': 0}
+[10.295021] (-) EventReactorShutdown: {}

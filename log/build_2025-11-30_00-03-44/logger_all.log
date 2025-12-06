@@ -1,0 +1,389 @@
+[0.160s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/usr/bin/colcon', 'build'][0m
+[0.160s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7839c09dd090>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7839c0b812d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7839c0b812d0>>, mixin_verb=('build',))[0m
+[0.412s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.412s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.412s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.412s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.412s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.412s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.412s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/myat/multi_drone_ws'
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.412s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.426s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.426s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.426s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.426s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.426s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.427s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extensions ['ignore', 'ignore_ament_install']
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extension 'ignore'
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extension 'ignore_ament_install'
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extensions ['colcon_pkg']
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extension 'colcon_pkg'
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extensions ['colcon_meta']
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extension 'colcon_meta'
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extensions ['ros']
+[0.428s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/bringup_drone) by extension 'ros'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/bringup_drone' with type 'ros.ament_python' and name 'bringup_drone'[0m
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extensions ['ignore', 'ignore_ament_install']
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extension 'ignore'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extension 'ignore_ament_install'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extensions ['colcon_pkg']
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extension 'colcon_pkg'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extensions ['colcon_meta']
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extension 'colcon_meta'
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extensions ['ros']
+[0.431s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/control) by extension 'ros'
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/control' with type 'ros.ament_cmake' and name 'control'[0m
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extensions ['ignore', 'ignore_ament_install']
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extension 'ignore'
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extension 'ignore_ament_install'
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extensions ['colcon_pkg']
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extension 'colcon_pkg'
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extensions ['colcon_meta']
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extension 'colcon_meta'
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extensions ['ros']
+[0.433s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap2px4) by extension 'ros'
+[0.434s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/mocap2px4' with type 'ros.ament_python' and name 'mocap2px4'[0m
+[0.434s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extension 'ignore'
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extension 'ignore_ament_install'
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extensions ['colcon_pkg']
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extension 'colcon_pkg'
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extensions ['colcon_meta']
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extension 'colcon_meta'
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extensions ['ros']
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mocap_fake_publisher) by extension 'ros'
+[0.435s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/mocap_fake_publisher' with type 'ros.ament_cmake' and name 'mocap_fake_publisher'[0m
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extension 'ignore'
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extension 'ignore_ament_install'
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extensions ['colcon_pkg']
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extension 'colcon_pkg'
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extensions ['colcon_meta']
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extension 'colcon_meta'
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extensions ['ros']
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/px4_msgs) by extension 'ros'
+[0.436s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'[0m
+[0.437s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.437s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.437s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.437s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.437s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.452s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) check parameters
+[0.452s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) discover
+[0.454s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 5 installed packages in /home/myat/multi_drone_ws/install[0m
+[0.455s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 7 installed packages in /home/myat/my_ws/install[0m
+[0.456s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 5 installed packages in /home/myat/my_uav/install[0m
+[0.456s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 2 installed packages in /home/myat/hex_ws/install[0m
+[0.458s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 335 installed packages in /opt/ros/humble[0m
+[0.460s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) using defaults
+[0.499s] [34mcolcon.colcon_core.package_selection[0m [1;30mWARNING[0m [33mSome selected packages are already built in one or more underlay workspaces:
+	'px4_msgs' is in: /home/myat/my_uav/install/px4_msgs, /home/myat/multi_drone_ws/install/px4_msgs
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding px4_msgs
+
+This may be promoted to an error in a future release of colcon-override-check.[0m
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'cmake_args' from command line to 'None'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'cmake_target' from command line to 'None'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'cmake_clean_cache' from command line to 'False'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'cmake_clean_first' from command line to 'False'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'cmake_force_configure' from command line to 'False'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'ament_cmake_args' from command line to 'None'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'catkin_cmake_args' from command line to 'None'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'bringup_drone' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'bringup_drone' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/myat/multi_drone_ws/build/bringup_drone', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/myat/multi_drone_ws/install/bringup_drone', 'merge_install': False, 'path': '/home/myat/multi_drone_ws/src/bringup_drone', 'symlink_install': False, 'test_result_base': None}[0m
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'cmake_args' from command line to 'None'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'cmake_target' from command line to 'None'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'cmake_clean_cache' from command line to 'False'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'cmake_clean_first' from command line to 'False'
+[0.501s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'cmake_force_configure' from command line to 'False'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'ament_cmake_args' from command line to 'None'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'catkin_cmake_args' from command line to 'None'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap2px4' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'mocap2px4' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/myat/multi_drone_ws/build/mocap2px4', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/myat/multi_drone_ws/install/mocap2px4', 'merge_install': False, 'path': '/home/myat/multi_drone_ws/src/mocap2px4', 'symlink_install': False, 'test_result_base': None}[0m
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'cmake_args' from command line to 'None'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'cmake_target' from command line to 'None'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'cmake_clean_cache' from command line to 'False'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'cmake_clean_first' from command line to 'False'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'cmake_force_configure' from command line to 'False'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'ament_cmake_args' from command line to 'None'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'catkin_cmake_args' from command line to 'None'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mocap_fake_publisher' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.502s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'mocap_fake_publisher' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/myat/multi_drone_ws/build/mocap_fake_publisher', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/myat/multi_drone_ws/install/mocap_fake_publisher', 'merge_install': False, 'path': '/home/myat/multi_drone_ws/src/mocap_fake_publisher', 'symlink_install': False, 'test_result_base': None}[0m
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'cmake_args' from command line to 'None'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'cmake_target' from command line to 'None'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'px4_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'px4_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/myat/multi_drone_ws/build/px4_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/myat/multi_drone_ws/install/px4_msgs', 'merge_install': False, 'path': '/home/myat/multi_drone_ws/src/px4_msgs', 'symlink_install': False, 'test_result_base': None}[0m
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'cmake_args' from command line to 'None'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'cmake_target' from command line to 'None'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'cmake_clean_first' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'cmake_force_configure' from command line to 'False'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'ament_cmake_args' from command line to 'None'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.503s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.504s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/myat/multi_drone_ws/build/control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/myat/multi_drone_ws/install/control', 'merge_install': False, 'path': '/home/myat/multi_drone_ws/src/control', 'symlink_install': False, 'test_result_base': None}[0m
+[0.504s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.505s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.505s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/myat/multi_drone_ws/src/px4_msgs' with build type 'ament_cmake'
+[0.505s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/myat/multi_drone_ws/src/px4_msgs'
+[0.508s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.508s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.508s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.514s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/home/myat/multi_drone_ws/src/bringup_drone' with build type 'ament_python'
+[0.514s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('bringup_drone', 'ament_prefix_path')
+[0.515s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/hook/ament_prefix_path.ps1'
+[0.515s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/hook/ament_prefix_path.dsv'
+[0.516s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/hook/ament_prefix_path.sh'
+[0.517s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.517s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.522s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/home/myat/multi_drone_ws/src/mocap2px4' with build type 'ament_python'
+[0.522s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('mocap2px4', 'ament_prefix_path')
+[0.523s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/hook/ament_prefix_path.ps1'
+[0.523s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/hook/ament_prefix_path.dsv'
+[0.524s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/hook/ament_prefix_path.sh'
+[0.524s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.524s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.530s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/myat/multi_drone_ws/src/mocap_fake_publisher' with build type 'ament_cmake'
+[0.530s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/myat/multi_drone_ws/src/mocap_fake_publisher'
+[0.531s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.531s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.543s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/myat/multi_drone_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/px4_msgs -- -j12 -l12[0m
+[0.932s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/home/myat/multi_drone_ws/src/bringup_drone'
+[0.933s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.933s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[1.356s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/home/myat/multi_drone_ws/src/mocap2px4'
+[1.356s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.356s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[1.373s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/myat/multi_drone_ws/build/mocap_fake_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/mocap_fake_publisher -- -j12 -l12[0m
+[1.487s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/myat/multi_drone_ws/build/mocap_fake_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/mocap_fake_publisher -- -j12 -l12[0m
+[1.504s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/myat/multi_drone_ws/build/mocap_fake_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/mocap_fake_publisher[0m
+[1.521s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(mocap_fake_publisher)
+[1.522s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/myat/multi_drone_ws/build/mocap_fake_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/mocap_fake_publisher[0m
+[1.524s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher' for CMake module files
+[1.525s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher' for CMake config files
+[1.525s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('mocap_fake_publisher', 'cmake_prefix_path')
+[1.525s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/hook/cmake_prefix_path.ps1'
+[1.526s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/hook/cmake_prefix_path.dsv'
+[1.526s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/hook/cmake_prefix_path.sh'
+[1.527s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/lib'
+[1.527s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/bin'
+[1.527s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/lib/pkgconfig/mocap_fake_publisher.pc'
+[1.528s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/lib/python3.10/site-packages'
+[1.528s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/bin'
+[1.528s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.ps1'
+[1.529s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.dsv'
+[1.530s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.sh'
+[1.531s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.bash'
+[1.532s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.zsh'
+[1.532s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/colcon-core/packages/mocap_fake_publisher)
+[1.533s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(mocap_fake_publisher)
+[1.534s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher' for CMake module files
+[1.535s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher' for CMake config files
+[1.535s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('mocap_fake_publisher', 'cmake_prefix_path')
+[1.535s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/hook/cmake_prefix_path.ps1'
+[1.536s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/hook/cmake_prefix_path.dsv'
+[1.537s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/hook/cmake_prefix_path.sh'
+[1.538s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/lib'
+[1.538s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/bin'
+[1.538s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/lib/pkgconfig/mocap_fake_publisher.pc'
+[1.538s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/lib/python3.10/site-packages'
+[1.539s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap_fake_publisher/bin'
+[1.539s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.ps1'
+[1.540s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.dsv'
+[1.540s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.sh'
+[1.541s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.bash'
+[1.542s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.zsh'
+[1.542s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/colcon-core/packages/mocap_fake_publisher)
+[1.770s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/myat/multi_drone_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/px4_msgs -- -j12 -l12[0m
+[1.772s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/myat/multi_drone_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/px4_msgs[0m
+[2.111s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/myat/multi_drone_ws/src/mocap2px4': PYTHONPATH=/home/myat/multi_drone_ws/build/mocap2px4/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mocap2px4 build --build-base /home/myat/multi_drone_ws/build/mocap2px4/build install --record /home/myat/multi_drone_ws/build/mocap2px4/install.log --single-version-externally-managed install_data[0m
+[2.117s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/myat/multi_drone_ws/src/bringup_drone': PYTHONPATH=/home/myat/multi_drone_ws/build/bringup_drone/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/myat/multi_drone_ws/install/bringup_drone/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bringup_drone build --build-base /home/myat/multi_drone_ws/build/bringup_drone/build install --record /home/myat/multi_drone_ws/build/bringup_drone/install.log --single-version-externally-managed install_data[0m
+[2.225s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(px4_msgs)
+[2.226s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs' for CMake module files
+[2.227s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs' for CMake config files
+[2.227s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/myat/multi_drone_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/px4_msgs[0m
+[2.236s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('px4_msgs', 'cmake_prefix_path')
+[2.236s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.ps1'
+[2.238s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.dsv'
+[2.240s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.sh'
+[2.242s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/lib'
+[2.242s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('px4_msgs', 'ld_library_path_lib')
+[2.242s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.ps1'
+[2.244s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.dsv'
+[2.245s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.sh'
+[2.247s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/bin'
+[2.247s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/lib/pkgconfig/px4_msgs.pc'
+[2.247s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/lib/python3.10/site-packages'
+[2.248s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/bin'
+[2.249s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.ps1'
+[2.250s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.dsv'
+[2.253s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.sh'
+[2.253s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.bash'
+[2.255s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.zsh'
+[2.255s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/myat/multi_drone_ws/install/px4_msgs/share/colcon-core/packages/px4_msgs)
+[2.256s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(px4_msgs)
+[2.256s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs' for CMake module files
+[2.257s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs' for CMake config files
+[2.265s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('px4_msgs', 'cmake_prefix_path')
+[2.266s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.ps1'
+[2.266s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.dsv'
+[2.267s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.sh'
+[2.268s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/lib'
+[2.268s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('px4_msgs', 'ld_library_path_lib')
+[2.268s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.ps1'
+[2.269s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.dsv'
+[2.269s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.sh'
+[2.270s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/bin'
+[2.270s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/lib/pkgconfig/px4_msgs.pc'
+[2.270s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/lib/python3.10/site-packages'
+[2.270s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/px4_msgs/bin'
+[2.270s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.ps1'
+[2.271s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.dsv'
+[2.272s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.sh'
+[2.272s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.bash'
+[2.273s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/px4_msgs/share/px4_msgs/package.zsh'
+[2.273s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/myat/multi_drone_ws/install/px4_msgs/share/colcon-core/packages/px4_msgs)
+[2.274s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/myat/multi_drone_ws/src/control' with build type 'ament_cmake'
+[2.275s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/myat/multi_drone_ws/src/control'
+[2.275s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.275s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[2.293s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/myat/multi_drone_ws/build/control': CMAKE_PREFIX_PATH=/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/control -- -j12 -l12[0m
+[2.601s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap2px4' for CMake module files
+[2.602s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/myat/multi_drone_ws/src/mocap2px4' returned '0': PYTHONPATH=/home/myat/multi_drone_ws/build/mocap2px4/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mocap2px4 build --build-base /home/myat/multi_drone_ws/build/mocap2px4/build install --record /home/myat/multi_drone_ws/build/mocap2px4/install.log --single-version-externally-managed install_data[0m
+[2.602s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap2px4' for CMake config files
+[2.603s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap2px4/lib'
+[2.603s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap2px4/bin'
+[2.603s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap2px4/lib/pkgconfig/mocap2px4.pc'
+[2.603s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages'
+[2.603s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('mocap2px4', 'pythonpath')
+[2.603s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/hook/pythonpath.ps1'
+[2.604s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/hook/pythonpath.dsv'
+[2.604s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/hook/pythonpath.sh'
+[2.605s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/mocap2px4/bin'
+[2.605s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(mocap2px4)
+[2.605s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/package.ps1'
+[2.606s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/package.dsv'
+[2.606s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/package.sh'
+[2.607s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/package.bash'
+[2.607s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/mocap2px4/share/mocap2px4/package.zsh'
+[2.607s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/myat/multi_drone_ws/install/mocap2px4/share/colcon-core/packages/mocap2px4)
+[2.608s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/bringup_drone' for CMake module files
+[2.609s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/bringup_drone' for CMake config files
+[2.609s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/myat/multi_drone_ws/src/bringup_drone' returned '0': PYTHONPATH=/home/myat/multi_drone_ws/build/bringup_drone/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/myat/multi_drone_ws/install/bringup_drone/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bringup_drone build --build-base /home/myat/multi_drone_ws/build/bringup_drone/build install --record /home/myat/multi_drone_ws/build/bringup_drone/install.log --single-version-externally-managed install_data[0m
+[2.610s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/bringup_drone/lib'
+[2.610s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/bringup_drone/bin'
+[2.610s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/bringup_drone/lib/pkgconfig/bringup_drone.pc'
+[2.610s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/bringup_drone/lib/python3.10/site-packages'
+[2.610s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('bringup_drone', 'pythonpath')
+[2.611s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/hook/pythonpath.ps1'
+[2.611s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/hook/pythonpath.dsv'
+[2.612s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/hook/pythonpath.sh'
+[2.612s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/bringup_drone/bin'
+[2.612s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(bringup_drone)
+[2.613s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/package.ps1'
+[2.613s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/package.dsv'
+[2.614s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/package.sh'
+[2.615s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/package.bash'
+[2.616s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/bringup_drone/share/bringup_drone/package.zsh'
+[2.616s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/myat/multi_drone_ws/install/bringup_drone/share/colcon-core/packages/bringup_drone)
+[18.421s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/myat/multi_drone_ws/build/control' returned '0': CMAKE_PREFIX_PATH=/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/control -- -j12 -l12[0m
+[18.423s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/myat/multi_drone_ws/build/control': CMAKE_PREFIX_PATH=/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/control[0m
+[18.448s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(control)
+[18.448s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control' for CMake module files
+[18.449s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/myat/multi_drone_ws/build/control' returned '0': CMAKE_PREFIX_PATH=/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/control[0m
+[18.449s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control' for CMake config files
+[18.449s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('control', 'cmake_prefix_path')
+[18.450s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/control/share/control/hook/cmake_prefix_path.ps1'
+[18.450s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/control/share/control/hook/cmake_prefix_path.dsv'
+[18.451s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/control/share/control/hook/cmake_prefix_path.sh'
+[18.452s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/lib'
+[18.452s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/bin'
+[18.452s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/lib/pkgconfig/control.pc'
+[18.452s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/lib/python3.10/site-packages'
+[18.452s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/bin'
+[18.452s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/control/share/control/package.ps1'
+[18.453s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/myat/multi_drone_ws/install/control/share/control/package.dsv'
+[18.453s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/control/share/control/package.sh'
+[18.454s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/control/share/control/package.bash'
+[18.454s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/control/share/control/package.zsh'
+[18.455s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/myat/multi_drone_ws/install/control/share/colcon-core/packages/control)
+[18.455s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(control)
+[18.455s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control' for CMake module files
+[18.456s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control' for CMake config files
+[18.456s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('control', 'cmake_prefix_path')
+[18.456s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/control/share/control/hook/cmake_prefix_path.ps1'
+[18.457s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/myat/multi_drone_ws/install/control/share/control/hook/cmake_prefix_path.dsv'
+[18.457s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/myat/multi_drone_ws/install/control/share/control/hook/cmake_prefix_path.sh'
+[18.457s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/lib'
+[18.457s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/bin'
+[18.457s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/lib/pkgconfig/control.pc'
+[18.458s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/lib/python3.10/site-packages'
+[18.458s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/myat/multi_drone_ws/install/control/bin'
+[18.458s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/control/share/control/package.ps1'
+[18.459s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/myat/multi_drone_ws/install/control/share/control/package.dsv'
+[18.459s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/control/share/control/package.sh'
+[18.460s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/control/share/control/package.bash'
+[18.460s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/myat/multi_drone_ws/install/control/share/control/package.zsh'
+[18.461s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/myat/multi_drone_ws/install/control/share/colcon-core/packages/control)
+[18.461s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[18.461s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[18.462s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[18.462s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[18.468s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[18.468s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[18.468s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[18.482s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[18.483s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/myat/multi_drone_ws/install/local_setup.ps1'
+[18.484s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/myat/multi_drone_ws/install/_local_setup_util_ps1.py'
+[18.486s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/myat/multi_drone_ws/install/setup.ps1'
+[18.488s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/myat/multi_drone_ws/install/local_setup.sh'
+[18.488s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/myat/multi_drone_ws/install/_local_setup_util_sh.py'
+[18.489s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/myat/multi_drone_ws/install/setup.sh'
+[18.491s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/myat/multi_drone_ws/install/local_setup.bash'
+[18.491s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/myat/multi_drone_ws/install/setup.bash'
+[18.493s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/myat/multi_drone_ws/install/local_setup.zsh'
+[18.494s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/myat/multi_drone_ws/install/setup.zsh'

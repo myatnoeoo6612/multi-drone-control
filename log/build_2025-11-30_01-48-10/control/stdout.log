@@ -1,0 +1,5 @@
+[35m[1mConsolidate compiler generated dependencies of target auto_fly_test[0m
+[ 75%] Built target px4_visualizer
+[ 75%] Built target tf_node
+[ 75%] Built target trajectory_fly
+[ 87%] [32mBuilding CXX object CMakeFiles/auto_fly_test.dir/src/auto_fly_test.cpp.o[0m

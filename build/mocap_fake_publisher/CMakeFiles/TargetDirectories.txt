@@ -1,0 +1,10 @@
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/uninstall.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/mocap_fake_publisher_uninstall.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/mocap_publisher.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/test.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/edit_cache.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/rebuild_cache.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/list_install_components.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/install.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/install/local.dir
+/home/myat/multi_drone_ws/build/mocap_fake_publisher/CMakeFiles/install/strip.dir

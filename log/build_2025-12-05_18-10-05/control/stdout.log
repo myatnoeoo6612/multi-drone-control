@@ -1,0 +1,6 @@
+[35m[1mConsolidate compiler generated dependencies of target wave[0m
+[ 40%] Built target tf_node
+[ 40%] Built target px4_visualizer
+[ 70%] Built target trajectory_fly
+[ 80%] Built target auto_fly_test
+[ 90%] [32mBuilding CXX object CMakeFiles/wave.dir/src/wave.cpp.o[0m

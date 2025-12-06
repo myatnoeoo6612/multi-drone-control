@@ -1,0 +1,37 @@
+[35m[1mConsolidate compiler generated dependencies of target wave[0m
+[ 80%] Built target px4_visualizer
+[ 80%] Built target auto_fly_test
+[ 80%] Built target tf_node
+[ 80%] Built target trajectory_fly
+[ 90%] [32mBuilding CXX object CMakeFiles/wave.dir/src/wave.cpp.o[0m
+[01m[K/home/myat/multi_drone_ws/src/control/src/wave.cpp:[m[K In member function ‘[01m[Kvoid TwoDroneSnake::run_leader_d2()[m[K’:
+[01m[K/home/myat/multi_drone_ws/src/control/src/wave.cpp:190:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<float, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  190 |             if ([01;35m[Kd.traj_index >= d.trajectory_points.size()[m[K)
+      |                 [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/myat/multi_drone_ws/src/control/src/wave.cpp:197:41:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<float, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  197 |             auto p2 = ([01;35m[Kd.traj_index + 1 < d.trajectory_points.size()[m[K)
+      |                        [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[100%] [32m[1mLinking CXX executable wave[0m
+[100%] Built target wave
+-- Install configuration: ""
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/tf_node
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/trajectory_fly
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/px4_visualizer
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/auto_fly_test
+-- Installing: /home/myat/multi_drone_ws/install/control/lib/control/wave
+-- Set runtime path of "/home/myat/multi_drone_ws/install/control/lib/control/wave" to ""
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/package_run_dependencies/control
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/parent_prefix_path/control
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/ament_prefix_path.sh
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/path.sh
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/path.dsv
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.bash
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.sh
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.zsh
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.dsv
+-- Installing: /home/myat/multi_drone_ws/install/control/share/control/package.dsv
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/packages/control
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/cmake/controlConfig.cmake
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/cmake/controlConfig-version.cmake
+-- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/package.xml

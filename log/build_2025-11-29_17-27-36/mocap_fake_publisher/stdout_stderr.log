@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/mocap_publisher.dir/src/mocap_publisher.cpp.o[0m
+[100%] [32m[1mLinking CXX executable mocap_publisher[0m
+[100%] Built target mocap_publisher
+-- Install configuration: ""
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/lib/mocap_fake_publisher/mocap_publisher
+-- Set runtime path of "/home/myat/multi_drone_ws/install/mocap_fake_publisher/lib/mocap_fake_publisher/mocap_publisher" to ""
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/package_run_dependencies/mocap_fake_publisher
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/parent_prefix_path/mocap_fake_publisher
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/ament_prefix_path.sh
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/ament_prefix_path.dsv
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/path.sh
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/path.dsv
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.bash
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.sh
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.zsh
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.dsv
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.dsv
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/packages/mocap_fake_publisher
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/cmake/mocap_fake_publisherConfig.cmake
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/cmake/mocap_fake_publisherConfig-version.cmake
+-- Installing: /home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.xml

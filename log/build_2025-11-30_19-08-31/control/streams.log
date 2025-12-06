@@ -1,0 +1,37 @@
+[0.015s] Invoking command in '/home/myat/multi_drone_ws/build/control': CMAKE_PREFIX_PATH=/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/control -- -j12 -l12
+[0.078s] [ 10%] [32mBuilding CXX object CMakeFiles/wave.dir/src/wave.cpp.o[0m
+[0.083s] [ 90%] Built target tf_node
+[0.084s] [ 90%] Built target px4_visualizer
+[0.084s] [ 90%] Built target trajectory_fly
+[0.084s] [ 90%] Built target auto_fly_test
+[3.095s] [01m[K/home/myat/multi_drone_ws/src/control/src/wave.cpp:[m[K In member function ‘[01m[Kvoid MultiDroneController::generate_spiral_or_wave(DroneHandle&, const Vector3f&)[m[K’:
+[3.095s] [01m[K/home/myat/multi_drone_ws/src/control/src/wave.cpp:114:73:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstart[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.095s]   114 |     void generate_spiral_or_wave(DroneHandle &d, [01;35m[Kconst Eigen::Vector3f &start[m[K)
+[3.096s]       |                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[12.460s] [100%] [32m[1mLinking CXX executable wave[0m
+[13.234s] [100%] Built target wave
+[13.249s] Invoked command in '/home/myat/multi_drone_ws/build/control' returned '0': CMAKE_PREFIX_PATH=/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --build /home/myat/multi_drone_ws/build/control -- -j12 -l12
+[13.261s] Invoking command in '/home/myat/multi_drone_ws/build/control': CMAKE_PREFIX_PATH=/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/control
+[13.269s] -- Install configuration: ""
+[13.270s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/tf_node
+[13.271s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/trajectory_fly
+[13.272s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/px4_visualizer
+[13.273s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/lib/control/auto_fly_test
+[13.274s] -- Installing: /home/myat/multi_drone_ws/install/control/lib/control/wave
+[13.281s] -- Set runtime path of "/home/myat/multi_drone_ws/install/control/lib/control/wave" to ""
+[13.281s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/package_run_dependencies/control
+[13.281s] -- Installing: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/parent_prefix_path/control
+[13.281s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/ament_prefix_path.sh
+[13.282s] -- Installing: /home/myat/multi_drone_ws/install/control/share/control/environment/ament_prefix_path.dsv
+[13.282s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/environment/path.sh
+[13.282s] -- Installing: /home/myat/multi_drone_ws/install/control/share/control/environment/path.dsv
+[13.282s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.bash
+[13.282s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.sh
+[13.282s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/local_setup.zsh
+[13.282s] -- Installing: /home/myat/multi_drone_ws/install/control/share/control/local_setup.dsv
+[13.282s] -- Installing: /home/myat/multi_drone_ws/install/control/share/control/package.dsv
+[13.282s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/ament_index/resource_index/packages/control
+[13.282s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/cmake/controlConfig.cmake
+[13.282s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/cmake/controlConfig-version.cmake
+[13.282s] -- Up-to-date: /home/myat/multi_drone_ws/install/control/share/control/package.xml
+[13.285s] Invoked command in '/home/myat/multi_drone_ws/build/control' returned '0': CMAKE_PREFIX_PATH=/home/myat/multi_drone_ws/install/px4_msgs:/home/myat/multi_drone_ws/install/control:/home/myat/multi_drone_ws/install/mocap_fake_publisher:/home/myat/my_ws/install/ros2sysmon:/home/myat/my_ws/install/ros2_controllers:/home/myat/my_ws/install/ign_ros2_control_demos:/home/myat/my_ws/install/ign_ros2_control:/home/myat/my_ws/install/gz_ros2_control_tests:/home/myat/my_ws/install/gz_ros2_control_demos:/home/myat/my_ws/install/gz_ros2_control:/home/myat/my_uav/install/vision_cpp:/home/myat/my_uav/install/control_cpp:/home/myat/my_uav/install/px4_msgs:/home/myat/multi_drone_ws/install/mocap2px4:/home/myat/multi_drone_ws/install/bringup_drone:/home/myat/hex_ws/install/hexapod_description:/home/myat/hex_ws/install/hexapod_control:/home/myat/my_uav/install/vision_python:/home/myat/my_uav/install/px4_offboard:/opt/ros/humble /usr/bin/cmake --install /home/myat/multi_drone_ws/build/control

@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/myat/my_ws/install/gz_ros2_control/include/**",
+        "/home/myat/my_uav/install/px4_msgs/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/myat/multi_drone_ws/src/control/include/**",
+        "/home/myat/multi_drone_ws/src/mocap_fake_publisher/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

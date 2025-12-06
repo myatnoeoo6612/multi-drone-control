@@ -1,0 +1,4 @@
+[01m[K/home/myat/multi_drone_ws/src/control/src/px4_visualizer.cpp:[m[K In constructor ‘[01m[KPX4Visualizer::PX4Visualizer()[m[K’:
+[01m[K/home/myat/multi_drone_ws/src/control/src/px4_visualizer.cpp:18:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kqos[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+   18 |     auto [01;35m[Kqos[m[K = rclcpp::QoS(rclcpp::KeepLast(10)).best_effort();
+      |          [01;35m[K^~~[m[K

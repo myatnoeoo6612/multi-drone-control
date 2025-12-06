@@ -1,0 +1,24 @@
+[1.950s] Invoking command in '/home/myat/multi_drone_ws/src/mocap2px4': PYTHONPATH=/home/myat/multi_drone_ws/build/mocap2px4/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mocap2px4 build --build-base /home/myat/multi_drone_ws/build/mocap2px4/build install --record /home/myat/multi_drone_ws/build/mocap2px4/install.log --single-version-externally-managed install_data
+[2.516s] running egg_info
+[2.516s] writing ../../build/mocap2px4/mocap2px4.egg-info/PKG-INFO
+[2.517s] writing dependency_links to ../../build/mocap2px4/mocap2px4.egg-info/dependency_links.txt
+[2.517s] writing entry points to ../../build/mocap2px4/mocap2px4.egg-info/entry_points.txt
+[2.517s] writing requirements to ../../build/mocap2px4/mocap2px4.egg-info/requires.txt
+[2.519s] writing top-level names to ../../build/mocap2px4/mocap2px4.egg-info/top_level.txt
+[2.519s] reading manifest file '../../build/mocap2px4/mocap2px4.egg-info/SOURCES.txt'
+[2.520s] writing manifest file '../../build/mocap2px4/mocap2px4.egg-info/SOURCES.txt'
+[2.520s] running build
+[2.520s] running build_py
+[2.520s] copying mocap2px4/fmu_mocap.py -> /home/myat/multi_drone_ws/build/mocap2px4/build/lib/mocap2px4
+[2.520s] running install
+[2.520s] running install_lib
+[2.520s] copying /home/myat/multi_drone_ws/build/mocap2px4/build/lib/mocap2px4/fmu_mocap.py -> /home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages/mocap2px4
+[2.522s] byte-compiling /home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages/mocap2px4/fmu_mocap.py to fmu_mocap.cpython-310.pyc
+[2.531s] running install_data
+[2.531s] running install_egg_info
+[2.531s] removing '/home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages/mocap2px4-0.0.0-py3.10.egg-info' (and everything under it)
+[2.535s] Copying ../../build/mocap2px4/mocap2px4.egg-info to /home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages/mocap2px4-0.0.0-py3.10.egg-info
+[2.544s] running install_scripts
+[2.617s] Installing fmu_mocap script to /home/myat/multi_drone_ws/install/mocap2px4/lib/mocap2px4
+[2.618s] writing list of installed files to '/home/myat/multi_drone_ws/build/mocap2px4/install.log'
+[2.716s] Invoked command in '/home/myat/multi_drone_ws/src/mocap2px4' returned '0': PYTHONPATH=/home/myat/multi_drone_ws/build/mocap2px4/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/myat/multi_drone_ws/install/mocap2px4/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mocap2px4 build --build-base /home/myat/multi_drone_ws/build/mocap2px4/build install --record /home/myat/multi_drone_ws/build/mocap2px4/install.log --single-version-externally-managed install_data

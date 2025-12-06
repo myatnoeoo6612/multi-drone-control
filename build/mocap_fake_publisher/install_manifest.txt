@@ -1,0 +1,16 @@
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/lib/mocap_fake_publisher/mocap_publisher
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/package_run_dependencies/mocap_fake_publisher
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/parent_prefix_path/mocap_fake_publisher
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/ament_prefix_path.sh
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/ament_prefix_path.dsv
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/path.sh
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/environment/path.dsv
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.bash
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.sh
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.zsh
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/local_setup.dsv
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.dsv
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/ament_index/resource_index/packages/mocap_fake_publisher
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/cmake/mocap_fake_publisherConfig.cmake
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/cmake/mocap_fake_publisherConfig-version.cmake
+/home/myat/multi_drone_ws/install/mocap_fake_publisher/share/mocap_fake_publisher/package.xml

@@ -1,0 +1,3 @@
+[console_scripts]
+fmu_mocap = mocap2px4.fmu_mocap:main
+

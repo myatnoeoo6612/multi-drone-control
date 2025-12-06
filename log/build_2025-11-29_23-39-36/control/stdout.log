@@ -1,0 +1,4 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/px4_visualizer.dir/src/px4_visualizer.cpp.o[0m
+[ 62%] Built target auto_fly_test
+[ 62%] Built target trajectory_fly
+[ 87%] Built target tf_node

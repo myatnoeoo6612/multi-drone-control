@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-10707a37f91df0170339.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "auto_fly_test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-auto_fly_test-95489a49bb7aeeff891e.json",
+					"name" : "auto_fly_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-control_uninstall-7b4e9a1e3dde02d6384e.json",
+					"name" : "control_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "px4_visualizer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-px4_visualizer-95ac3ebc903fd44cfd83.json",
+					"name" : "px4_visualizer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tf_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tf_node-68ebb00837917053c943.json",
+					"name" : "tf_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_fly::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_fly-3b31c19ae314a17fd3d6.json",
+					"name" : "trajectory_fly",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-4672fedbee3bbdd7bbbb.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wave::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wave-5b37b8094ad9c4a436fd.json",
+					"name" : "wave",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/myat/multi_drone_ws/build/control",
+		"source" : "/home/myat/multi_drone_ws/src/control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
