@@ -16,53 +16,54 @@ class MultiDroneTFNode : public rclcpp::Node
 public:
     MultiDroneTFNode() : Node("multi_drone_tf_node")
     {
-        // PX4 drone 1
-        sub_odom_drone1_ = this->create_subscription<px4_msgs::msg::VehicleOdometry>(
-            "/px4_1/fmu/out/vehicle_odometry",
-            rclcpp::SensorDataQoS(),
-            std::bind(&MultiDroneTFNode::odometry_callback_drone1, this, _1));
-
-        pub_drone1_base_ = this->create_publisher<geometry_msgs::msg::PoseStamped>(
-            "/drone_1/base_link", 50);
-
-        pub_drone1_cam_ = this->create_publisher<geometry_msgs::msg::PoseStamped>(
-            "/drone_1/camera_link", 50);
-
-        // PX4 drone 2
-        sub_odom_drone2_ = this->create_subscription<px4_msgs::msg::VehicleOdometry>(
-            "/px4_2/fmu/out/vehicle_odometry",
-            rclcpp::SensorDataQoS(),
-            std::bind(&MultiDroneTFNode::odometry_callback_drone2, this, _1));
-
-        pub_drone2_base_ = this->create_publisher<geometry_msgs::msg::PoseStamped>(
-            "/drone_2/base_link", 50);
-
-        pub_drone2_cam_ = this->create_publisher<geometry_msgs::msg::PoseStamped>(
-            "/drone_2/camera_link", 50);
+        // ---------- Create subscribers + publishers for 5 drones ----------
+        init_drone(1);
+        init_drone(2);
+        init_drone(3);
+        init_drone(4);
+        init_drone(5);
 
         // Shared TF broadcaster
         tf_broadcaster_ = std::make_unique<tf2_ros::TransformBroadcaster>(*this);
 
-        // Timer to broadcast TF
+        // Timer (30 Hz)
         timer_ = this->create_wall_timer(
             std::chrono::milliseconds(33),
             std::bind(&MultiDroneTFNode::broadcast_transforms, this));
     }
 
 private:
-    // ----------------------------
-    // ODOMETRY CALLBACKS
-    // ----------------------------
-    void odometry_callback_drone1(const px4_msgs::msg::VehicleOdometry::SharedPtr msg)
+
+    // ============================================================
+    //  CREATE ALL SUB & PUB FOR A DRONE
+    // ============================================================
+    void init_drone(int id)
     {
-        handle_odometry(msg, last_pose_drone1_, valid_drone1_);
+        std::string px4_ns = "/px4_" + std::to_string(id);
+        std::string drone_ns = "/drone_" + std::to_string(id);
+
+        // Subscriber
+        auto sub = this->create_subscription<px4_msgs::msg::VehicleOdometry>(
+            px4_ns + "/fmu/out/vehicle_odometry",
+            rclcpp::SensorDataQoS(),
+            [this, id](const px4_msgs::msg::VehicleOdometry::SharedPtr msg)
+            {
+                handle_odometry(msg, last_pose_[id], valid_[id]);
+            });
+
+        subs_.push_back(sub);
+
+        // Publishers
+        pubs_base_[id] = this->create_publisher<geometry_msgs::msg::PoseStamped>(
+            drone_ns + "/base_link", 50);
+
+        pubs_cam_[id] = this->create_publisher<geometry_msgs::msg::PoseStamped>(
+            drone_ns + "/camera_link", 50);
     }
 
-    void odometry_callback_drone2(const px4_msgs::msg::VehicleOdometry::SharedPtr msg)
-    {
-        handle_odometry(msg, last_pose_drone2_, valid_drone2_);
-    }
-
+    // ============================================================
+    // ODOMETRY PROCESSING
+    // ============================================================
     void handle_odometry(
         const px4_msgs::msg::VehicleOdometry::SharedPtr msg,
         geometry_msgs::msg::Pose &store_pose,
@@ -77,9 +78,7 @@ private:
 
         // Quaternion NED → ENU
         tf2::Quaternion q_ned(msg->q[1], msg->q[2], msg->q[3], msg->q[0]);
-        tf2::Quaternion q_rot;
-        q_rot.setRPY(0, 0, 0);  // (No rotation needed if your original intention was identity)
-        tf2::Quaternion q_enu = q_rot * q_ned;
+        tf2::Quaternion q_enu = q_ned;
         q_enu.normalize();
 
         pose.orientation = tf2::toMsg(q_enu);
@@ -88,34 +87,46 @@ private:
         valid_flag = true;
     }
 
-    // ----------------------------
-    // TF BROADCAST LOOP
-    // ----------------------------
+    // ============================================================
+    // BROADCAST TRANSFORMS FOR ALL DRONES
+    // ============================================================
     void broadcast_transforms()
     {
         auto now = this->now();
 
-        if (valid_drone1_)
-            process_drone("drone_1", last_pose_drone1_, pub_drone1_base_, pub_drone1_cam_, now);
-
-        if (valid_drone2_)
-            process_drone("drone_2", last_pose_drone2_, pub_drone2_base_, pub_drone2_cam_, now);
+        for (int id = 1; id <= 5; id++)
+        {
+            if (valid_[id])
+            {
+                process_drone(
+                    id,
+                    last_pose_[id],
+                    pubs_base_[id],
+                    pubs_cam_[id],
+                    now);
+            }
+        }
     }
 
+    // ============================================================
+    // PROCESS SINGLE DRONE
+    // ============================================================
     void process_drone(
-        const std::string &name,
+        int id,
         const geometry_msgs::msg::Pose &base_pose,
         rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pub_base,
         rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pub_cam,
         const rclcpp::Time &stamp)
     {
-        // Base link pose
+        std::string drone_ns = "drone_" + std::to_string(id);
+
+        // Publish base pose
         publish_pose(pub_base, base_pose, stamp, "world");
 
-        // world → <drone>/base_link
-        publish_tf("world", name + "/base_link", base_pose, stamp);
+        // TF: world -> drone_i/base_link
+        publish_tf("world", drone_ns + "/base_link", base_pose, stamp);
 
-        // static offset to camera
+        // Camera relative offset
         geometry_msgs::msg::Pose cam_rel;
         cam_rel.position.x = 0.066;
         cam_rel.position.y = 0.0;
@@ -125,19 +136,20 @@ private:
         q.setRPY(0, M_PI_2, 0);
         cam_rel.orientation = tf2::toMsg(q);
 
-        // base_link → camera_link
-        publish_tf(name + "/base_link", name + "/camera_link", cam_rel, stamp);
+        // base_link -> camera_link
+        publish_tf(drone_ns + "/base_link", drone_ns + "/camera_link", cam_rel, stamp);
 
-        // Compose world → camera_link pose
+        // Compose world → camera pose
         geometry_msgs::msg::Pose world_cam = compose_poses(base_pose, cam_rel);
+
         publish_pose(pub_cam, world_cam, stamp, "world");
 
-        publish_tf("world", name + "/camera_link", world_cam, stamp);
+        publish_tf("world", drone_ns + "/camera_link", world_cam, stamp);
     }
 
-    // ----------------------------
-    // MATH
-    // ----------------------------
+    // ============================================================
+    // POSE MATH
+    // ============================================================
     geometry_msgs::msg::Pose compose_poses(
         const geometry_msgs::msg::Pose &p1,
         const geometry_msgs::msg::Pose &p2)
@@ -155,9 +167,7 @@ private:
         out.position.x = t.getOrigin().x();
         out.position.y = t.getOrigin().y();
         out.position.z = t.getOrigin().z();
-
-        tf2::Quaternion q = t.getRotation();
-        out.orientation = tf2::toMsg(q);
+        out.orientation = tf2::toMsg(t.getRotation());
 
         return out;
     }
@@ -192,25 +202,18 @@ private:
         tf_broadcaster_->sendTransform(tf);
     }
 
-    // ----------------------------
+    // ============================================================
     // MEMBERS
-    // ----------------------------
-    rclcpp::Subscription<px4_msgs::msg::VehicleOdometry>::SharedPtr sub_odom_drone1_;
-    rclcpp::Subscription<px4_msgs::msg::VehicleOdometry>::SharedPtr sub_odom_drone2_;
+    // ============================================================
+    std::vector<rclcpp::Subscription<px4_msgs::msg::VehicleOdometry>::SharedPtr> subs_;
 
-    rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pub_drone1_base_;
-    rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pub_drone1_cam_;
+    std::map<int, rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr> pubs_base_;
+    std::map<int, rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr> pubs_cam_;
 
-    rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pub_drone2_base_;
-    rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pub_drone2_cam_;
-
-    geometry_msgs::msg::Pose last_pose_drone1_;
-    geometry_msgs::msg::Pose last_pose_drone2_;
-    bool valid_drone1_ = false;
-    bool valid_drone2_ = false;
+    std::map<int, geometry_msgs::msg::Pose> last_pose_;
+    std::map<int, bool> valid_;
 
     std::unique_ptr<tf2_ros::TransformBroadcaster> tf_broadcaster_;
-
     rclcpp::TimerBase::SharedPtr timer_;
 };
 

@@ -1,6 +1,6 @@
-// === TWO-DRONE SNAKE FOLLOWING WITH LANDING (D2 → D3) ===
-// Leader: D2 (STRAIGHT TRAJECTORY)
-// Follower: D3 (snake following with yaw-rotated offset)
+// === FIVE-DRONE SNAKE FOLLOWING ===
+// Leader: D2 (straight trajectory)
+// Followers: D3 → D4 → D5 → D6 (each follows the one in front, with yaw-rotated offset)
 
 #include <rclcpp/rclcpp.hpp>
 #include <px4_msgs/msg/offboard_control_mode.hpp>
@@ -25,7 +25,7 @@ struct DroneHandle
     rclcpp::Subscription<px4_msgs::msg::VehicleStatus>::SharedPtr status_sub;
 
     Eigen::Vector3f pos = Eigen::Vector3f::Zero();
-    Eigen::Vector3f vel = Eigen::Vector3f::Zero();    // <-- velocity added
+    Eigen::Vector3f vel = Eigen::Vector3f::Zero();
     float yaw = 0.0f;
 
     uint8_t arm_state = 0;
@@ -39,60 +39,54 @@ struct DroneHandle
     std::vector<Eigen::Vector3f> trajectory_points;
 };
 
-class TwoDroneSnake : public rclcpp::Node
+class FiveDroneSnake : public rclcpp::Node
 {
 public:
-    TwoDroneSnake()
-        : Node("two_drone_snake_following"), clock_(RCL_STEADY_TIME)
+    FiveDroneSnake()
+        : Node("five_drone_snake_following"), clock_(RCL_STEADY_TIME)
     {
-        init_drone(d2, "/px4_1", 2);   // leader
-        init_drone(d3, "/px4_2", 3);   // follower
+        init_drone(d2, "/px4_1", 2);   // LEADER
+        init_drone(d3, "/px4_2", 3);   // follower 1
+        init_drone(d4, "/px4_3", 4);   // follower 2
+        init_drone(d5, "/px4_4", 5);   // follower 3
+        init_drone(d6, "/px4_5", 6);   // follower 4
 
-        leader_history.reserve(HISTORY_SIZE);
-        leader_yaw_history.reserve(HISTORY_SIZE);
+        leader_history.resize(HISTORY_SIZE);
+        leader_yaw_history.resize(HISTORY_SIZE);
 
-        timer_ = create_wall_timer(
-            100ms, std::bind(&TwoDroneSnake::control_loop, this));
+        timer_ = create_wall_timer(100ms, std::bind(&FiveDroneSnake::loop, this));
 
-        RCLCPP_INFO(this->get_logger(),
-                    "=== TWO-DRONE SNAKE FOLLOWING (STRAIGHT) STARTED ===");
+        RCLCPP_INFO(this->get_logger(), "=== FIVE-DRONE SNAKE FOLLOWING STARTED ===");
     }
 
 private:
     static constexpr int HISTORY_SIZE = 20000;
-    static constexpr float FOLLOW_DIST = 0.2f;
+    static constexpr float FOLLOW_DIST = 0.1f;
 
     std::vector<Eigen::Vector3f> leader_history;
     std::vector<float> leader_yaw_history;
 
-    // ======================== INIT ================================
+    // ======================================================
+    // INIT DRONE
+    // ======================================================
     void init_drone(DroneHandle &d, const std::string &prefix, int system_id)
     {
         d.prefix = prefix;
         d.system_id = system_id;
-
         auto qos = rclcpp::SensorDataQoS();
 
-        // ODOMETRY SUBSCRIBER (position + velocity)
         d.odom_sub = create_subscription<px4_msgs::msg::VehicleOdometry>(
             prefix + "/fmu/out/vehicle_odometry",
             qos,
             [&d](const px4_msgs::msg::VehicleOdometry::SharedPtr msg)
             {
-                d.pos.x() = msg->position[0];
-                d.pos.y() = msg->position[1];
-                d.pos.z() = msg->position[2];
-
-                d.vel.x() = msg->velocity[0];   // <---- velocity added
-                d.vel.y() = msg->velocity[1];
-                d.vel.z() = msg->velocity[2];
+                d.pos << msg->position[0], msg->position[1], msg->position[2];
+                d.vel << msg->velocity[0], msg->velocity[1], msg->velocity[2];
 
                 float q0 = msg->q[0], q1 = msg->q[1], q2 = msg->q[2], q3 = msg->q[3];
-                d.yaw = atan2(2 * (q0*q3 + q1*q2),
-                               1 - 2 * (q2*q2 + q3*q3));
+                d.yaw = atan2(2*(q0*q3 + q1*q2), 1 - 2*(q2*q2 + q3*q3));
             });
 
-        // STATUS SUBSCRIBER
         d.status_sub = create_subscription<px4_msgs::msg::VehicleStatus>(
             prefix + "/fmu/out/vehicle_status",
             qos,
@@ -101,7 +95,6 @@ private:
                 d.arm_state = msg->arming_state;
             });
 
-        // PUBLISHERS
         d.offboard_pub = create_publisher<px4_msgs::msg::OffboardControlMode>(
             prefix + "/fmu/in/offboard_control_mode", 50);
 
@@ -112,33 +105,28 @@ private:
             prefix + "/fmu/in/vehicle_command", 50);
     }
 
-    // ======================== LOOP ================================
-    void control_loop()
+    // ======================================================
+    // LOOP
+    // ======================================================
+    void loop()
     {
-        // Debug velocity printing (leader + follower)
-        RCLCPP_INFO(this->get_logger(),
-                    "[%s] vel=(%.2f %.2f %.2f) pos=(%.2f %.2f %.2f)",
-                    d2.prefix.c_str(),
-                    d2.vel.x(), d2.vel.y(), d2.vel.z(),
-                    d2.pos.x(), d2.pos.y(), d2.pos.z());
+        run_leader(d2);
 
-        RCLCPP_INFO(this->get_logger(),
-                    "[%s] vel=(%.2f %.2f %.2f) pos=(%.2f %.2f %.2f)",
-                    d3.prefix.c_str(),
-                    d3.vel.x(), d3.vel.y(), d3.vel.z(),
-                    d3.pos.x(), d3.pos.y(), d3.pos.z());
-
-        run_leader_d2();
-        run_follower_d3();
+        run_follower(d3, d2, 1);
+        run_follower(d4, d3, 2);
+        run_follower(d5, d4, 3);
+        run_follower(d6, d5, 4);
     }
 
-    // ==================== STRAIGHT LINE PATH ==========================
-    void generate_straight_trajectory(DroneHandle &d)
+    // ======================================================
+    // LEADER TRAJECTORY
+    // ======================================================
+    void generate_trajectory(DroneHandle &d)
     {
-        const int N = 180;
+        int N = 180;
         d.trajectory_points.clear();
 
-        for (int i = 0; i <= N; i++)
+        for (int i = 0; i < N; i++)
         {
             float y = float(i) * (15.0f / N);
             float x = 0.0f;
@@ -146,44 +134,27 @@ private:
 
             d.trajectory_points.emplace_back(x, y, z);
         }
-
-        RCLCPP_INFO(this->get_logger(), "[Leader] Straight trajectory generated");
     }
 
-    // ==================== FIND SNAKE INDEX ========================
-    int find_snake_index()
+    // ======================================================
+    // State machine: Leader (Drone 2)
+    // ======================================================
+    void run_leader(DroneHandle &d)
     {
-        if (leader_history.size() < 3)
-            return -1;
-
-        Eigen::Vector3f head = leader_history.back();
-
-        for (int i = leader_history.size() - 2; i >= 0; i--)
-        {
-            if ((head - leader_history[i]).norm() >= FOLLOW_DIST)
-                return i;
-        }
-        return -1;
-    }
-
-    // ======================== LEADER ===============================
-    void run_leader_d2()
-    {
-        DroneHandle &d = d2;
         publish_offboard(d);
 
         if (d.state == "WARMUP")
         {
-            publish_sp(d, 0,0,-0.3, 0);
+            publish_sp(d, 0,0,-0.3,0);
             if (++d.warmup_counter > 15) d.state = "OFFBOARD";
             return;
         }
 
         if (d.state == "OFFBOARD")
         {
-            publish_sp(d, 0,0,-0.3,0);
-            set_offboard(d);
-            rclcpp::sleep_for(100ms);
+            publish_sp(d,0,0,-0.3,0);
+            set_offboard(d); 
+            rclcpp::sleep_for(100ms); 
             arm(d);
             d.state = "TAKEOFF";
             return;
@@ -194,7 +165,7 @@ private:
             publish_sp(d, 0,0,-4,0);
             if (fabs(d.pos.z() - (-4)) < 0.5f)
             {
-                generate_straight_trajectory(d);
+                generate_trajectory(d);
                 d.traj_index = 0;
                 d.state = "STRAIGHT";
             }
@@ -209,10 +180,9 @@ private:
                 return;
             }
 
-            auto p  = d.trajectory_points[d.traj_index];
-            auto p2 = (d.traj_index+1 < d.trajectory_points.size())
-                      ? d.trajectory_points[d.traj_index+1]
-                      : p;
+            auto p = d.trajectory_points[d.traj_index];
+            auto p2 = (d.traj_index+1<d.trajectory_points.size())
+                      ? d.trajectory_points[d.traj_index+1] : p;
 
             float yaw = atan2(p2.y() - p.y(), p2.x() - p.x());
 
@@ -220,89 +190,82 @@ private:
 
             leader_history.push_back(p);
             leader_yaw_history.push_back(yaw);
-
-            if (leader_history.size() > HISTORY_SIZE)
-            {
-                leader_history.erase(leader_history.begin());
-                leader_yaw_history.erase(leader_yaw_history.begin());
-            }
-
             d.traj_index++;
             return;
         }
 
         if (d.state == "LAND")
         {
-            publish_sp(d, d.pos.x(), d.pos.y(), -0.1, d.yaw);
+            publish_sp(d, d.pos.x(), d.pos.y(), -0.2, d.yaw);
             land_cmd(d);
         }
     }
 
-    // ======================== FOLLOWER ===============================
-    void run_follower_d3()
+    // ======================================================
+    // State machine: FOLLOWER
+    // Each follower follows the history of the drone in front
+    // ======================================================
+    void run_follower(DroneHandle &F, DroneHandle &leader, int index)
     {
-        DroneHandle &d = d3;
-        publish_offboard(d);
+        publish_offboard(F);
 
-        if (d.state == "WARMUP")
+        if (F.state == "WARMUP")
         {
-            publish_sp(d,0,0,-0.3,0);
-            if (++d.warmup_counter > 15) d.state = "OFFBOARD";
+            publish_sp(F,0,0,-0.3,0);
+            if (++F.warmup_counter > 15) F.state = "OFFBOARD";
             return;
         }
 
-        if (d.state == "OFFBOARD")
+        if (F.state == "OFFBOARD")
         {
-            publish_sp(d,0,0,-0.3,0);
-            set_offboard(d);
+            publish_sp(F,0,0,-0.3,0);
+            set_offboard(F);
             rclcpp::sleep_for(100ms);
-            arm(d);
-            d.state = "TAKEOFF";
+            arm(F);
+            F.state = "TAKEOFF";
             return;
         }
 
-        if (d.state == "TAKEOFF")
+        if (F.state == "TAKEOFF")
         {
-            publish_sp(d,0,0,-4,0);
-            if (fabs(d.pos.z() - (-4)) < 0.5f)
-                d.state = "FOLLOW";
+            publish_sp(F,0,0,-4,0);
+            if (fabs(F.pos.z() - (-4)) < 0.4f)
+                F.state = "FOLLOW";
             return;
         }
 
-        if (d.state == "FOLLOW")
+        if (F.state == "FOLLOW")
         {
             if (d2.state == "LAND")
             {
-                d.state = "LAND";
+                F.state = "LAND";
                 return;
             }
 
-            int idx = find_snake_index();
-            if (idx < 0) return;
+            int hist_index = int(leader_history.size()) - (index * 25);
+            if (hist_index < 0 || hist_index >= (int)leader_history.size())
+                return;
 
-            Eigen::Vector3f lead = leader_history[idx];
-            float lead_yaw = leader_yaw_history[idx];
+            Eigen::Vector3f target = leader_history[hist_index];
+            float yaw = leader_yaw_history[hist_index];
 
-            float dx = -FOLLOW_DIST * cos(lead_yaw);
-            float dy = -FOLLOW_DIST * sin(lead_yaw);
+            float dx = -FOLLOW_DIST * cos(yaw);
+            float dy = -FOLLOW_DIST * sin(yaw);
 
-            Eigen::Vector3f target;
-            target.x() = lead.x() + dx;
-            target.y() = lead.y() + dy;
-            target.z() = -4;
-
-            publish_sp(d, target.x(), target.y(), target.z(), lead_yaw);
+            publish_sp(F, target.x()+dx, target.y()+dy, -4.0f, yaw);
             return;
         }
 
-        if (d.state == "LAND")
+        if (F.state == "LAND")
         {
-            publish_sp(d, d.pos.x(), d.pos.y(), -0.1, d.yaw);
-            land_cmd(d);
+            publish_sp(F, F.pos.x(), F.pos.y(), -0.2, F.yaw);
+            land_cmd(F);
         }
     }
 
-    // ====================== PX4 HELPERS ======================
+    // ======================================================
+    // PX4 helpers
+    // ======================================================
     void publish_offboard(DroneHandle &d)
     {
         px4_msgs::msg::OffboardControlMode msg;
@@ -322,8 +285,7 @@ private:
 
     void set_offboard(DroneHandle &d)
     {
-        send_cmd(d, px4_msgs::msg::VehicleCommand::VEHICLE_CMD_DO_SET_MODE,
-                 1,6);
+        send_cmd(d, px4_msgs::msg::VehicleCommand::VEHICLE_CMD_DO_SET_MODE, 1,6);
     }
 
     void arm(DroneHandle &d)
@@ -351,7 +313,7 @@ private:
         d.cmd_pub->publish(msg);
     }
 
-    DroneHandle d2, d3;
+    DroneHandle d2, d3, d4, d5, d6;
     rclcpp::Clock clock_;
     rclcpp::TimerBase::SharedPtr timer_;
 };
@@ -359,7 +321,7 @@ private:
 int main(int argc,char**argv)
 {
     rclcpp::init(argc,argv);
-    rclcpp::spin(std::make_shared<TwoDroneSnake>());
+    rclcpp::spin(std::make_shared<FiveDroneSnake>());
     rclcpp::shutdown();
     return 0;
 }

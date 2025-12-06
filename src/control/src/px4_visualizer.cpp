@@ -7,6 +7,8 @@
 #include <visualization_msgs/msg/marker.hpp>
 #include <Eigen/Dense>
 #include <string>
+#include <vector>
+#include <array>
 
 class PX4Visualizer : public rclcpp::Node
 {
@@ -15,16 +17,14 @@ public:
   {
     using namespace std::placeholders;
 
-    auto qos = rclcpp::QoS(rclcpp::KeepLast(10)).best_effort();
-
     // ---------------------------
-    // Init two drones
+    // Init FIVE drones
     // ---------------------------
-    init_drone(drone1_, "drone_1", "/px4_1",
-               {0.1, 0.4, 1.0, 1.0}); // BLUE
-
-    init_drone(drone2_, "drone_2", "/px4_2",
-               {1.0, 0.2, 0.2, 1.0}); // RED
+    init_drone(drones_[0], "drone_1", "/px4_1", {0.1, 0.4, 1.0, 1.0}); // BLUE
+    init_drone(drones_[1], "drone_2", "/px4_2", {1.0, 0.2, 0.2, 1.0}); // RED
+    init_drone(drones_[2], "drone_3", "/px4_3", {0.2, 1.0, 0.2, 1.0}); // GREEN
+    init_drone(drones_[3], "drone_4", "/px4_4", {1.0, 1.0, 0.2, 1.0}); // YELLOW
+    init_drone(drones_[4], "drone_5", "/px4_5", {0.7, 0.2, 1.0, 1.0}); // PURPLE
 
     // Timer to publish RViz data
     timer_ = this->create_wall_timer(
@@ -58,12 +58,12 @@ private:
     std::array<float, 4> color;
   };
 
-  DroneData drone1_, drone2_;
+  std::array<DroneData, 5> drones_;
   rclcpp::TimerBase::SharedPtr timer_;
   size_t trail_size_ = 800;
 
   // -----------------------------------------------------------
-  // Initialize each drone instance
+  // Initialize one drone instance
   // -----------------------------------------------------------
   void init_drone(DroneData &D,
                   const std::string &name,
@@ -77,7 +77,7 @@ private:
     D.sub_att = this->create_subscription<px4_msgs::msg::VehicleAttitude>(
         ns + "/fmu/out/vehicle_attitude",
         qos,
-        [this, &D](const px4_msgs::msg::VehicleAttitude::SharedPtr msg)
+        [&D](const px4_msgs::msg::VehicleAttitude::SharedPtr msg)
         {
           D.quat = Eigen::Quaternionf(msg->q[0], msg->q[1], msg->q[2], msg->q[3]);
         });
@@ -86,7 +86,7 @@ private:
     D.sub_lpos = this->create_subscription<px4_msgs::msg::VehicleLocalPosition>(
         ns + "/fmu/out/vehicle_local_position",
         qos,
-        [this, &D](const px4_msgs::msg::VehicleLocalPosition::SharedPtr msg)
+        [&D](const px4_msgs::msg::VehicleLocalPosition::SharedPtr msg)
         {
           D.pos = {msg->y, msg->x, -msg->z};
           D.vel = {msg->vy, msg->vx, -msg->vz};
@@ -96,7 +96,7 @@ private:
     D.sub_setpoint = this->create_subscription<px4_msgs::msg::TrajectorySetpoint>(
         ns + "/fmu/in/trajectory_setpoint",
         qos,
-        [this, &D](const px4_msgs::msg::TrajectorySetpoint::SharedPtr msg)
+        [&D](const px4_msgs::msg::TrajectorySetpoint::SharedPtr msg)
         {
           D.setpoint = {msg->position[1], msg->position[0], -msg->position[2]};
         });
@@ -190,12 +190,12 @@ private:
   }
 
   // -----------------------------------------------------------
-  // Timer to update visuals
+  // Timer: update visuals for all drones
   // -----------------------------------------------------------
   void timer_callback()
   {
-    publish_drone_visuals(drone1_);
-    publish_drone_visuals(drone2_);
+    for (auto &D : drones_)
+      publish_drone_visuals(D);
   }
 };
 

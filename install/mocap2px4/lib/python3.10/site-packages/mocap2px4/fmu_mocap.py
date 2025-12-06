@@ -22,43 +22,38 @@ class Mocap2Px4(Node):
         )
 
         # ---------------------------------------------
-        # PX4 PUBLISHERS
+        # Create publishers for 5 drones
         # ---------------------------------------------
-        self.pub_px4_1 = self.create_publisher(
-            VehicleOdometry, "/px4_1/fmu/in/vehicle_visual_odometry", qos_profile)
+        self.pub_px4 = {}
 
-        self.pub_px4_2 = self.create_publisher(
-            VehicleOdometry, "/px4_2/fmu/in/vehicle_visual_odometry", qos_profile)
+        for i in range(1, 6):
+            topic = f"/px4_{i}/fmu/in/vehicle_visual_odometry"
+            self.pub_px4[i] = self.create_publisher(VehicleOdometry, topic, qos_profile)
 
         # ---------------------------------------------
-        # MOCAP SUBSCRIBERS
+        # Subscribe mocap topics for 5 drones
         # ---------------------------------------------
-        self.sub_mocap_1 = self.create_subscription(
-            PoseStamped,
-            "/fake_mocap/drone_1/pose",
-            self.mocap_callback_drone_1,
-            qos_profile)
+        for i in range(1, 6):
+            topic = f"/fake_mocap/drone_{i}/pose"
+            self.create_subscription(
+                PoseStamped,
+                topic,
+                lambda msg, drone_id=i: self.mocap_callback(msg, drone_id),
+                qos_profile
+            )
 
-        self.sub_mocap_2 = self.create_subscription(
-            PoseStamped,
-            "/fake_mocap/drone_2/pose",
-            self.mocap_callback_drone_2,
-            qos_profile)
-
-        self.get_logger().info("Subscribed to /fake_mocap/drone_1/pose and /fake_mocap/drone_2/pose")
+        self.get_logger().info("Subscribed to /fake_mocap/drone_{1..5}/pose")
 
 
     # ---------------------------------------------------
-    # POSE CONVERSION: ENU → NED
+    # ENU → NED CONVERSION
     # ---------------------------------------------------
     def convert_pose_to_px4(self, msg: PoseStamped):
-        # Position ENU → NED
         position = np.zeros(3)
         position[0] = msg.pose.position.x        # X_enu -> X_ned
         position[1] = -msg.pose.position.y       # Y_enu -> -Y_ned
         position[2] = -msg.pose.position.z       # Z_enu -> -Z_ned
 
-        # Quaternion ENU → NED
         q = np.zeros(4)
         q[0] = msg.pose.orientation.w
         q[1] = msg.pose.orientation.x
@@ -69,7 +64,7 @@ class Mocap2Px4(Node):
 
 
     # ---------------------------------------------------
-    # PX4 ODOMETRY MESSAGE BUILDER
+    # PX4 VehicleOdometry builder
     # ---------------------------------------------------
     def make_px4_odometry(self, position, q):
         msg = VehicleOdometry()
@@ -92,22 +87,12 @@ class Mocap2Px4(Node):
 
 
     # ---------------------------------------------------
-    # DRONE 1 CALLBACK
+    # Unified callback for all drones
     # ---------------------------------------------------
-    def mocap_callback_drone_1(self, msg):
+    def mocap_callback(self, msg: PoseStamped, drone_id: int):
         position, q = self.convert_pose_to_px4(msg)
         odom_msg = self.make_px4_odometry(position, q)
-        self.pub_px4_1.publish(odom_msg)
-
-
-    # ---------------------------------------------------
-    # DRONE 2 CALLBACK
-    # ---------------------------------------------------
-    def mocap_callback_drone_2(self, msg):
-        position, q = self.convert_pose_to_px4(msg)
-        odom_msg = self.make_px4_odometry(position, q)
-        self.pub_px4_2.publish(odom_msg)
-
+        self.pub_px4[drone_id].publish(odom_msg)
 
 
 def main(args=None):
